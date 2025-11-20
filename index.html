@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>JSON ↔ TOON Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>JSON ↔ TOON Converter</h1>
+
+    <div id="dropZone" class="drop-zone">
+      Drag & drop JSON/TOON here — or click to paste
+      <input id="fileInput" type="file" accept=".json,.txt,.toon" />
+    </div>
+
+    <label>Input</label>
+    <textarea id="inputArea" placeholder="Paste JSON or TOON here"></textarea>
+
+    <div class="controls">
+      <button id="jsonToToonBtn">JSON → TOON</button>
+      <button id="toonToJsonBtn">TOON → JSON</button>
+      <button id="downloadBtn">Download Output</button>
+      <button id="clearBtn">Clear</button>
+    </div>
+
+    <label>Output</label>
+    <textarea id="outputArea" readonly placeholder="Converted output appears here"></textarea>
+  </div>
+
+  <script src="parser/toon.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
